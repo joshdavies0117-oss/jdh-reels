@@ -1,0 +1,204 @@
+{
+  "_note": "Fill every [[ ]] and <media_id ...>. No credits spent yet. See GUIDELINE.md.",
+  "higgsfield": {
+    "project_name": "JDH Walkthrough 30s (Sketcher)",
+    "project_id": "a55e6021-084f-4cf0-a7c4-0dc1ef33b932",
+    "folder_id": "a55e6021-084f-4cf0-a7c4-0dc1ef33b932",
+    "workspace_id": "51c43f59-0472-48de-8cf1-8a9d81cebb28"
+  },
+  "global_style": "Continuous single take, smooth gimbal camera at eye level, constant slow walking speed, no cuts, no camera shake. Architecture, layout, furniture, materials and colours exactly match the start and end frames; nothing added, removed or reshaped. Empty space, no people, no text. [[LOOK]] architectural visualisation, [[TIME OF DAY / LIGHT]], [[KEY MATERIALS]], 24mm lens, crisp straight vertical lines.",
+  "refs": {
+    "R0": {
+      "file": "refs/R0.png",
+      "media_id": null
+    },
+    "R1": {
+      "file": "refs/R1.png",
+      "media_id": null
+    },
+    "R2": {
+      "file": "refs/R2.png",
+      "media_id": null
+    },
+    "R3": {
+      "file": "refs/R3.png",
+      "media_id": null
+    },
+    "R4": {
+      "file": "refs/R4.png",
+      "media_id": null
+    },
+    "R5": {
+      "file": "refs/R5.png",
+      "media_id": null
+    },
+    "R6": {
+      "file": "refs/R6.png",
+      "media_id": null
+    }
+  },
+  "shots": [
+    {
+      "shot": 1,
+      "time": "0-5s",
+      "space": "[[exterior / approach]]",
+      "start": "R0",
+      "end": "R1",
+      "clip_file": "clips/01.mp4",
+      "params": {
+        "model": "kling3_0",
+        "mode": "pro",
+        "duration": 5,
+        "sound": "off",
+        "aspect_ratio": "9:16",
+        "folder_id": "a55e6021-084f-4cf0-a7c4-0dc1ef33b932",
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "<media_id of R0>"
+          },
+          {
+            "role": "end_image",
+            "value": "<media_id of R1>"
+          }
+        ],
+        "prompt": "Slow push-in along the approach toward the entrance, moving from the start frame view to the end frame view, [[ONE DETAIL TO NOTICE]]. Continuous single take, smooth gimbal camera at eye level, constant slow walking speed, no cuts, no camera shake. Architecture, layout, furniture, materials and colours exactly match the start and end frames; nothing added, removed or reshaped. Empty space, no people, no text. [[LOOK]] architectural visualisation, [[TIME OF DAY / LIGHT]], [[KEY MATERIALS]], 24mm lens, crisp straight vertical lines."
+      }
+    },
+    {
+      "shot": 2,
+      "time": "5-10s",
+      "space": "[[entrance -> foyer]]",
+      "start": "R1",
+      "end": "R2",
+      "clip_file": "clips/02.mp4",
+      "params": {
+        "model": "kling3_0",
+        "mode": "pro",
+        "duration": 5,
+        "sound": "off",
+        "aspect_ratio": "9:16",
+        "folder_id": "a55e6021-084f-4cf0-a7c4-0dc1ef33b932",
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "<media_id of R1>"
+          },
+          {
+            "role": "end_image",
+            "value": "<media_id of R2>"
+          }
+        ],
+        "prompt": "Walk forward through the front door into the foyer, moving from the start frame view to the end frame view, [[ONE DETAIL TO NOTICE]]. Continuous single take, smooth gimbal camera at eye level, constant slow walking speed, no cuts, no camera shake. Architecture, layout, furniture, materials and colours exactly match the start and end frames; nothing added, removed or reshaped. Empty space, no people, no text. [[LOOK]] architectural visualisation, [[TIME OF DAY / LIGHT]], [[KEY MATERIALS]], 24mm lens, crisp straight vertical lines."
+      }
+    },
+    {
+      "shot": 3,
+      "time": "10-15s",
+      "space": "[[living area]]",
+      "start": "R2",
+      "end": "R3",
+      "clip_file": "clips/03.mp4",
+      "params": {
+        "model": "kling3_0",
+        "mode": "pro",
+        "duration": 5,
+        "sound": "off",
+        "aspect_ratio": "9:16",
+        "folder_id": "a55e6021-084f-4cf0-a7c4-0dc1ef33b932",
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "<media_id of R2>"
+          },
+          {
+            "role": "end_image",
+            "value": "<media_id of R3>"
+          }
+        ],
+        "prompt": "Forward glide with a gentle pan across the living area, moving from the start frame view to the end frame view, [[ONE DETAIL TO NOTICE]]. Continuous single take, smooth gimbal camera at eye level, constant slow walking speed, no cuts, no camera shake. Architecture, layout, furniture, materials and colours exactly match the start and end frames; nothing added, removed or reshaped. Empty space, no people, no text. [[LOOK]] architectural visualisation, [[TIME OF DAY / LIGHT]], [[KEY MATERIALS]], 24mm lens, crisp straight vertical lines."
+      }
+    },
+    {
+      "shot": 4,
+      "time": "15-20s",
+      "space": "[[kitchen / dining]]",
+      "start": "R3",
+      "end": "R4",
+      "clip_file": "clips/04.mp4",
+      "params": {
+        "model": "kling3_0",
+        "mode": "pro",
+        "duration": 5,
+        "sound": "off",
+        "aspect_ratio": "9:16",
+        "folder_id": "a55e6021-084f-4cf0-a7c4-0dc1ef33b932",
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "<media_id of R3>"
+          },
+          {
+            "role": "end_image",
+            "value": "<media_id of R4>"
+          }
+        ],
+        "prompt": "Lateral track along the kitchen counter, moving from the start frame view to the end frame view, [[ONE DETAIL TO NOTICE]]. Continuous single take, smooth gimbal camera at eye level, constant slow walking speed, no cuts, no camera shake. Architecture, layout, furniture, materials and colours exactly match the start and end frames; nothing added, removed or reshaped. Empty space, no people, no text. [[LOOK]] architectural visualisation, [[TIME OF DAY / LIGHT]], [[KEY MATERIALS]], 24mm lens, crisp straight vertical lines."
+      }
+    },
+    {
+      "shot": 5,
+      "time": "20-25s",
+      "space": "[[bedroom / feature room]]",
+      "start": "R4",
+      "end": "R5",
+      "clip_file": "clips/05.mp4",
+      "params": {
+        "model": "kling3_0",
+        "mode": "pro",
+        "duration": 5,
+        "sound": "off",
+        "aspect_ratio": "9:16",
+        "folder_id": "a55e6021-084f-4cf0-a7c4-0dc1ef33b932",
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "<media_id of R4>"
+          },
+          {
+            "role": "end_image",
+            "value": "<media_id of R5>"
+          }
+        ],
+        "prompt": "Slow arc around the focal point of the room, moving from the start frame view to the end frame view, [[ONE DETAIL TO NOTICE]]. Continuous single take, smooth gimbal camera at eye level, constant slow walking speed, no cuts, no camera shake. Architecture, layout, furniture, materials and colours exactly match the start and end frames; nothing added, removed or reshaped. Empty space, no people, no text. [[LOOK]] architectural visualisation, [[TIME OF DAY / LIGHT]], [[KEY MATERIALS]], 24mm lens, crisp straight vertical lines."
+      }
+    },
+    {
+      "shot": 6,
+      "time": "25-30s",
+      "space": "[[hero view]]",
+      "start": "R5",
+      "end": "R6",
+      "clip_file": "clips/06.mp4",
+      "params": {
+        "model": "kling3_0",
+        "mode": "pro",
+        "duration": 5,
+        "sound": "off",
+        "aspect_ratio": "9:16",
+        "folder_id": "a55e6021-084f-4cf0-a7c4-0dc1ef33b932",
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "<media_id of R5>"
+          },
+          {
+            "role": "end_image",
+            "value": "<media_id of R6>"
+          }
+        ],
+        "prompt": "Slow pull-back and gentle rise revealing the hero view, then hold, moving from the start frame view to the end frame view, [[ONE DETAIL TO NOTICE]]. Continuous single take, smooth gimbal camera at eye level, constant slow walking speed, no cuts, no camera shake. Architecture, layout, furniture, materials and colours exactly match the start and end frames; nothing added, removed or reshaped. Empty space, no people, no text. [[LOOK]] architectural visualisation, [[TIME OF DAY / LIGHT]], [[KEY MATERIALS]], 24mm lens, crisp straight vertical lines."
+      }
+    }
+  ]
+}
