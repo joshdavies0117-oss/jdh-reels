@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stone by Stone storyboard</title>
+<meta name="claude:search" content="Storyboard and script for a launch film of about three minutes for an AI institute, made for an auditorium screen. Pencil-style sketches of ten scenes sit beside the picture, words, sound and meaning of each, with an energy timeline, cast list, AI generation plan and open decisions. Also called a shooting board, treatment or shot list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a director's storyboard for a launch film, warm and sure of itself
+   IDEA the shooting board pinned under a cinema screen: pencil frames on white sheets
+   PICTURE the auditorium at the climax, rows of heads facing a giant screen where a bird of light leaves a dry-stone wall
+   COLOUR night hero; white sheets and ink; gold for light and AI footage, flag green for phone footage, red for camera moves
+   TYPE Archivo expanded 800 for titles, Archivo for text, Kalam for pencil notes
+   LAYOUT title and facts over a full-bleed auditorium; timeline; symbols; scene rows (frame left, notes right); plan; decisions */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121110);--ink:light-dark(#171513,#eeebe6);--mute:light-dark(#5a554e,#a9a399);--rule:light-dark(#e2ded7,#2e2b27);--card:light-dark(#f5f3ef,#1c1a18);--gold:#f2a900;--green:light-dark(#0b7a3e,#46c983);--red:light-dark(#c4122f,#ff7272)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-stretch:118%;font-weight:800;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,44px);max-width:24ch}
+h4{font-size:22px}
+p{margin:0 0 .8em}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.hero{background:#0c0b0a;color:#f1ede6}
+.htop{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end;padding-bottom:clamp(20px,3vw,36px)}
+.hero h1{font-size:clamp(52px,8.4vw,116px);font-stretch:125%;letter-spacing:-.03em;line-height:.94}
+.lede{font-size:18px;max-width:54ch;color:#d9d3c9;margin:20px 0 0}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin:0}
+.facts div{border-top:1px solid #3d3832;padding-top:8px}
+.facts dt{font-size:14px;color:#aaa297}
+.facts dd{margin:0;font-weight:700;font-size:18px}
+.aud{position:relative;height:clamp(240px,46vw,600px)}
+.aud svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cap{font-size:14px;color:#aaa297;margin:0}
+.hero .capb{padding-top:14px;padding-bottom:22px}
+#hgl{animation:br 5s ease-in-out infinite alternate}
+@keyframes br{from{opacity:.55}to{opacity:.9}}
+.nav{display:flex;gap:4px 26px;overflow-x:auto;white-space:nowrap;border-bottom:1px solid var(--rule);padding-top:0;padding-bottom:0;background:var(--bg)}
+.nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:13px 0;min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover{color:var(--red)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,4vw,56px);align-items:end}
+.split p{font-size:17px;max-width:60ch}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;color:var(--mute);margin:26px 0 6px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:7px}
+.fig{position:relative;min-height:320px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+#arc text{font-size:14px;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+#arc .tk{fill:var(--mute)}
+#arc .tn{font-weight:700}
+.figcap{font-size:14px;color:var(--mute);max-width:80ch;margin-top:10px}
+.means{list-style:none;padding:0;margin:26px 0 0}
+.means li{display:grid;grid-template-columns:48px minmax(0,13em) minmax(0,1fr) max-content;gap:6px 24px;padding:18px 0;border-top:1px solid var(--rule);align-items:start}
+.means svg{width:48px;height:48px;color:var(--ink)}
+.means b{font-size:18px;font-stretch:112%;line-height:1.2}
+.means p{margin:0}
+.means .sc{font-size:14px;color:var(--mute);white-space:nowrap}
+.bhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+.bhead p{max-width:60ch;color:var(--mute);margin:12px 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:0 20px;border-radius:99px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.btn.o{background:transparent;color:var(--ink)}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn.o:hover{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,.nav a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.msg{font-size:14px;color:var(--green);min-height:1em}
+textarea{width:100%;min-height:220px;margin-top:14px;font:14px/1.5 ui-monospace,Menlo,monospace;border:1px solid var(--rule);border-radius:6px;padding:12px;background:var(--card);color:var(--ink)}
+.act{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:30px;padding:34px 0 12px;border-bottom:3px solid var(--ink)}
+.act span{font-weight:600;font-size:15px;color:var(--mute);font-stretch:100%;letter-spacing:0}
+.scene{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);padding:28px 0;border-bottom:1px solid var(--rule)}
+.pan{background:#fff;border:1px solid var(--rule);border-radius:6px;overflow:hidden;aspect-ratio:16/9}
+.pan svg{display:block;width:100%;height:100%}
+.pan text{font-family:Kalam,cursive;font-size:13px}
+.pan .n{fill:#1d1b19;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.pan .nd{fill:#fff;paint-order:stroke;stroke:#151412;stroke-width:3px}
+.pan .ui{font-family:Archivo,sans-serif;font-weight:600}
+.pan .wm{font-family:Archivo,sans-serif;font-weight:800;font-stretch:112%}
+.words{margin-top:16px}
+.words p{margin:0 0 12px}
+.who{display:block;font-size:14px;font-weight:700;color:var(--mute)}
+.line{font-size:18px;line-height:1.4}
+.aside{font-size:14px;color:var(--mute)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 0 6px}
+.tc{font-variant-numeric:tabular-nums;color:var(--red);font-weight:700;white-space:nowrap;font-size:15px}
+.tag{font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.tag.ai{background:#f2a900;color:#171513}
+.tag.ugc{background:#0b7a3e;color:#fff}
+.tag.gfx{background:var(--ink);color:var(--bg)}
+.tag.hyb{background:#f2a900;color:#171513;box-shadow:inset -14px 0 0 #0b7a3e;padding-right:22px}
+.notes{margin:0}
+.notes dt{font-size:14px;font-weight:700;margin-top:14px}
+.notes dd{margin:2px 0 0}
+.make{margin:18px 0 0;padding:12px 14px;background:var(--card);border-radius:6px;font-size:14px}
+table{width:100%;border-collapse:collapse;margin-top:22px}
+th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td:first-child{font-weight:700;white-space:nowrap}
+.plan{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);margin-top:28px;align-items:start}
+.route{list-style:none;margin:0;padding:0}
+.route li{position:relative;padding:0 0 22px 54px}
+.route li::before{content:"";position:absolute;left:15px;top:10px;bottom:-10px;width:4px;background:var(--gold)}
+.route li:last-child::before{display:none}
+.dot{position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:15px}
+.route b{display:block;font-size:18px;line-height:1.3}
+.route span{color:var(--mute);font-size:15px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px}
+.figs div{border-top:3px solid var(--ink);padding-top:8px}
+.figs .big{display:block;font-size:clamp(40px,5vw,60px);font-weight:800;font-stretch:118%;line-height:1;font-variant-numeric:tabular-nums}
+.figs span{font-size:15px;color:var(--mute)}
+.side p{font-size:15px;color:var(--mute);margin:22px 0 14px}
+.grid2{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.grid2 li{padding:16px 0;border-top:1px solid var(--rule)}
+.grid2 b{display:block;font-size:17px;margin-bottom:4px}
+.dec{counter-reset:d}
+.dec li{counter-increment:d;position:relative;padding-left:40px}
+.dec li::before{content:counter(d);position:absolute;left:0;top:16px;font-weight:800;font-size:22px;font-stretch:118%;color:var(--red)}
+.def{display:block;margin-top:6px;font-size:15px}
+.def i{font-style:normal;font-weight:700}
+.foot{font-size:14px;color:var(--mute);border-top:1px solid var(--rule)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+@media(max-width:860px){.means li{grid-template-columns:48px minmax(0,1fr)}.means li>svg{grid-row:1/span 3}.means li>p,.means .sc{grid-column:2}.plan{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.htop,.split,.scene{grid-template-columns:minmax(0,1fr)}.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;font-weight:600;color:var(--mute);font-size:13px}.stack td:first-child{padding-inline-start:0;font-size:17px}.stack td:first-child::before{display:none}}
+@media(prefers-reduced-motion:reduce){#hgl{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+<defs>
+<filter id="pen" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="7" result="nz"/><feDisplacementMap in="SourceGraphic" in2="nz" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="bl" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="hb" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#1d1b19" stroke-width=".7" opacity=".5"/></pattern>
+<pattern id="stonepat" width="24" height="10" patternUnits="userSpaceOnUse"><rect width="24" height="10" fill="#e8e3da"/><path d="M0 4.5H24M0 9.5H24M8 0V4.5M20 0V4.5M2 5V10M14 5V10" stroke="#151412" stroke-width="1"/></pattern>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd970"/><stop offset=".45" stop-color="#f2a900" stop-opacity=".45"/><stop offset="1" stop-color="#f2a900" stop-opacity="0"/></radialGradient>
+<radialGradient id="hglow"><stop offset="0" stop-color="#ffe08a" stop-opacity=".75"/><stop offset=".5" stop-color="#f2a900" stop-opacity=".22"/><stop offset="1" stop-color="#f2a900" stop-opacity="0"/></radialGradient>
+<radialGradient id="spill"><stop offset="0" stop-color="#f2a900" stop-opacity=".2"/><stop offset="1" stop-color="#f2a900" stop-opacity="0"/></radialGradient>
+<radialGradient id="niche"><stop offset="0" stop-color="#fffbe8"/><stop offset=".55" stop-color="#ffc93a"/><stop offset="1" stop-color="#8a4b10"/></radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1430"/><stop offset=".5" stop-color="#4b2536"/><stop offset=".72" stop-color="#b7582a"/><stop offset=".8" stop-color="#f2a900"/></linearGradient>
+<linearGradient id="bgrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#ffe7a0"/><stop offset="1" stop-color="#f2a900"/></linearGradient>
+<clipPath id="scr"><rect x="230" y="30" width="1140" height="641"/></clipPath>
+<clipPath id="wallc"><path d="M230 520Q800 470 1370 520V672H230Z"/></clipPath>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d21f2b"/></marker>
+<g id="bfly"><path d="M-6-4C-26-20-50-46-70-58L-62-46-66-44-56-34-60-31-48-22-50-18-36-12-36-8-20-2-8 6Z"/><path d="M6-4C26-20 50-46 70-58L62-46 66-44 56-34 60-31 48-22 50-18 36-12 36-8 20-2 8 6Z"/><path d="M0-18C8-16 9 0 6 14 4 22-4 22-6 14-9 0-8-16 0-18Z"/><circle cx="0" cy="-22" r="6"/><path d="M-3-19 0-11 3-19Z"/><path d="M-6 18-9 34 0 30 9 34 6 18Z"/></g>
+</defs>
+</svg>
+
+<header class="hero">
+  <div class="band wrap htop" style="padding-bottom:28px">
+    <div>
+      <h1>Stone by Stone</h1>
+      <p class="lede">A launch film for the Zimbabwe AI Institute, made for a full auditorium. A grandmother’s mbira, a girl with a cracked phone and a stone city built without mortar carry one argument: AI is not arriving from somewhere else. It is the next course of stone on a wall Zimbabwe has been building for centuries. The film ends by admitting it was made entirely with AI.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Runtime</dt><dd>2 min 55 s</dd></div>
+      <div><dt>Structure</dt><dd>10 scenes, 5 acts</dd></div>
+      <div><dt>Footage</dt><dd>AI cinematic + phone UGC</dd></div>
+      <div><dt>Ends on</dt><dd>“100% made with AI”</dd></div>
+    </dl>
+  </div>
+  <div class="aud"><svg id="aud" viewBox="0 0 1600 800" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Sketch of the auditorium during scene 7: rows of audience silhouettes face a giant screen where a bird of light rises out of a glowing dry-stone wall"></svg></div>
+  <div class="band wrap capb"><p class="cap">Scene 7 as the room will see it: the soapstone bird breaks out of the wall and flies at the audience. A rough sketch, not a final frame.</p></div>
+</header>
+
+<nav class="nav band" aria-label="Sections">
+  <a href="#shape">Shape</a><a href="#symbols">Symbols</a><a href="#board">Storyboard</a><a href="#cast">Cast</a><a href="#plan">Production plan</a><a href="#room">In the room</a><a href="#decide">Decisions</a>
+</nav>
+
+<main>
+<section class="band" id="shape"><div class="wrap">
+  <div class="split">
+    <h2>Two minutes of build, two seconds of silence, then the name</h2>
+    <p>The film moves like an mbira song: one note, a second part that answers it, a long build. Phone footage breaks the spell at 0:50 so the story feels lived-in rather than like an advert. At 2:12 everything drops out, and the name arrives into a silent room.</p>
+  </div>
+  <div class="legend" aria-hidden="true">
+    <span><i class="sw" style="background:#f2a900"></i>AI cinematic</span>
+    <span><i class="sw" style="background:var(--green)"></i>Phone UGC</span>
+    <span><i class="sw" style="background:linear-gradient(90deg,#f2a900 50%,var(--green) 50%)"></i>AI + UGC</span>
+    <span><i class="sw" style="background:var(--mute)"></i>Graphic and type</span>
+  </div>
+  <div class="fig" id="arcbox"><svg id="arc" role="img" aria-label="Energy curve across the film's 2 minutes 55 seconds, rising to a peak at the bird's flight, dropping to silence at 2:12, then rising again for the reveal"></svg></div>
+  <p class="figcap">The curve is the intended intensity of picture and sound. The strip shows what kind of footage carries each scene, numbered as in the storyboard.</p>
+</div></section>
+
+<section class="band" id="symbols" style="padding-top:0"><div class="wrap">
+  <h2>Five symbols do the quiet work</h2>
+  <ul class="means" id="means"></ul>
+</div></section>
+
+<section class="band" id="board" style="padding-top:0"><div class="wrap">
+  <div class="bhead">
+    <div><h2>Ten scenes in five acts</h2><p>Each frame is a rough pencil sketch of the key moment. The lines under each frame are the script.</p></div>
+    <div class="btns"><button class="btn" id="cpScript" type="button">Copy full script</button><span class="msg" id="msgScript" aria-live="polite"></span></div>
+  </div>
+  <textarea id="taScript" hidden readonly aria-label="Full script text"></textarea>
+  <div id="scenes"></div>
+</div></section>
+
+<section class="band" id="cast" style="padding-top:0"><div class="wrap">
+  <h2>Lock the cast first, so every face holds from shot to shot</h2>
+  <table class="stack"><thead><tr><th>Who</th><th>Scenes</th><th>Look</th><th>Voice</th></tr></thead><tbody id="castRows"></tbody></table>
+</div></section>
+
+<section class="band" id="plan" style="padding-top:0"><div class="wrap">
+  <h2>From this page to Higgsfield in eight steps</h2>
+  <div class="plan">
+    <ol class="route" id="route"></ol>
+    <div class="side">
+      <div class="figs" id="figs"></div>
+      <p>Nothing gets generated until you approve this board. Each batch gets priced with Higgsfield’s cost estimate before it runs.</p>
+      <div class="btns"><button class="btn o" id="cpPrompts" type="button">Copy prompt seeds</button><span class="msg" id="msgPrompts" aria-live="polite"></span></div>
+      <textarea id="taPrompts" hidden readonly aria-label="Prompt seeds text"></textarea>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="room" style="padding-top:0"><div class="wrap">
+  <h2>Built for a big room</h2>
+  <ul class="grid2" id="roomList"></ul>
+</div></section>
+
+<section class="band" id="decide" style="padding-top:0"><div class="wrap">
+  <h2>Eight calls to make before we generate</h2>
+  <ol class="grid2 dec" id="decList"></ol>
+</div></section>
+</main>
+
+<footer class="band foot"><div class="wrap">
+  <p>Draft v1, 7 December 2026. Every person, line and shot here is a plan for AI generation, not real footage. The Shona and Ndebele lines and proverbs need a native speaker’s check before voicing.</p>
+</div></footer>
+
+<script>
+{
+const INK='#1d1b19',GOLD='#f2a900',NIGHT='#151412',CAM='#d21f2b';
+const f=n=>(+n).toFixed(1);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mm=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
+function rng(seed){let s=seed;return()=>(s=s*16807%2147483647)/2147483647}
+function mix(a,b,t){const h=s=>[1,3,5].map(i=>parseInt(s.slice(i,i+2),16));const A=h(a),B=h(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('')}
+
+const ACTS=[['Act I: Origin',0,50,'I Origin'],['Act II: Now',50,90,'II Now'],['Act III: Together',90,108,'III Together'],['Act IV: Flight',108,134,'IV Flight'],['Act V: Reveal',134,175,'V Reveal']];
+const KN={ai:'AI cinematic',ugc:'Phone UGC',hyb:'AI + UGC',gfx:'Graphic'};
+
+const S=[
+{n:1,act:0,t:'One note',a:0,b:10,k:'gfx',
+ pic:'Black screen. A single pinpoint of warm light opens at the centre and breathes with the sound.',
+ w:[],
+ snd:'One mbira key, played once and left to ring for six seconds in a silent room. Nothing else.',
+ why:'Every big thing starts as one note, one stone, one idea. This exact note returns just before the reveal.',
+ mk:'No generation. The light is animated in code; the note is cut from the AI score.',p:'',sh:[0,0,0]},
+{n:2,act:0,t:'Stone on stone',a:10,b:32,k:'ai',
+ pic:'Extreme close-up: a calloused hand sets a rough granite block onto a dry-stone wall. No mortar. The camera cranes up as course after course rises in time-lapse, until dawn mist lifts off the Great Enclosure and its chevron pattern.',
+ w:[['Gogo, voice-over','Long before anyone called it technology, we were building.','Shona, English subtitles'],['Gogo','Stone on stone. No mortar. Only knowledge, and hands that knew where each stone belonged.'],['Gogo','It is still standing.']],
+ snd:'Stone grinding on stone, wind, dawn birds. A low drone grows under the voice.',
+ why:'AI is not something arriving from overseas. Building with knowledge is the oldest thing Zimbabwe does.',
+ mk:'3 shots, still image first, then animated.',p:'Extreme macro of a weathered hand placing a rough granite block on a dry-stone wall with no mortar, raking golden dawn light, dust in the air, shallow depth of field, anamorphic, cinematic',sh:[3,0,0]},
+{n:3,act:0,t:'Hand to hand',a:32,b:50,k:'ai',
+ pic:'Night in a round kitchen hut, firelight. Gogo holds an mbira inside its gourd. Rufaro, about ten, watches. Gogo guides the girl’s thumb onto a key. Close-up: an old thumb and a small thumb on the same metal key.',
+ w:[['Gogo','Kuziva mbuya huudzwa.','Shona proverb, subtitled “You only know because someone told you”'],['Gogo','Nobody is born knowing. Everything we know, somebody handed to us.']],
+ snd:'Fire crackle. Gogo plays the opening phrase of the lead mbira part; the girl repeats it, badly. A soft laugh.',
+ why:'Teaching is passing something from hand to hand. The Institute is a new fireside for the oldest act there is.',
+ mk:'3 shots, still first, then animated. Gogo and young Rufaro are locked as characters before this.',p:'Warm firelight inside a round rural Zimbabwean kitchen hut at night, a grandmother in a headwrap guiding a ten-year-old girl’s thumb on an mbira set inside a gourd resonator, intimate, 50mm, film grain',sh:[3,0,0]},
+{n:4,act:1,t:'Somewhere else',a:50,b:68,k:'ugc',
+ pic:'Hard cut to phone footage: vertical, shaky, real. Rufaro, now nineteen, studies by phone torch during a power cut. A kombi rank at rush hour. A voice note arrives from her cousin abroad. She looks out of the window at the Harare skyline.',
+ w:[['Cousin, voice note','Sha, they’re hiring AI people over here. Just come.','tinny phone speaker'],['Rufaro, to her phone','Everyone keeps telling me the future is somewhere else.']],
+ snd:'The score cuts out mid-note. Phone-mic hiss, hooting kombis, a generator, a message ping.',
+ why:'The honest tension: talent, scarcity and the pull to leave. The film says it out loud before it answers it.',
+ mk:'4 phone-style clips: one talking selfie with lip-sync, three handheld.',p:'Vertical smartphone selfie video at night, young Zimbabwean woman lit only by her phone torch during a power cut, notes spread on a bed, handheld shake, real phone grain',sh:[0,4,0]},
+{n:5,act:1,t:'The questions',a:68,b:90,k:'ugc',
+ pic:'Selfie clips pop onto the screen one at a time, each a person asking one question. Then they multiply: six, forty, two hundred, until the whole screen is faces.',
+ w:[['Farmer, Masvingo, in his maize','Can it tell me when the rains will come?'],['Student, Bulawayo internet café','Can I build my own?','Ndebele and English'],['Nurse, rural clinic, night shift','Can it help me catch what I miss?'],['Tailor, Mbare','Will it take my work, or help me grow it?'],['Boy, about eight, school uniform','Does it speak Shona?'],['Gogo, phone far too close to her face','Hello? Is it recording? Ah.','the laugh line for the room']],
+ snd:'Each voice clear on its own, then overlapping into a crowd murmur that swells.',
+ why:'Ordinary people’s questions are the curriculum. Munhu munhu nevanhu: a person is a person through other people.',
+ mk:'6 talking UGC clips plus about 30 portrait stills for the mosaic. Record Gogo’s scene 10 line in the same session.',p:'Handheld vertical selfie video, Zimbabwean farmer in a green maize field at midday speaking straight to camera, natural light, phone audio feel',sh:[0,6,30]},
+{n:6,act:2,t:'Many stones, one wall',a:90,b:108,k:'hyb',
+ pic:'The mosaic slides and locks together. Every phone tile becomes a granite block, and the faces build the same dry-stone wall from scene 2. The chevron pattern along the top lights up gold and a pulse runs along it like current.',
+ w:[['Gogo','Rume rimwe harikombi churu.','Shona proverb, subtitled “One man cannot surround an anthill”'],['Rufaro','Then we do it together.']],
+ snd:'The mbira returns with a second, interlocking part. Hosho shakers and drums build underneath.',
+ why:'In mbira music two players lock their parts together and neither part is the song alone. People and AI, the same way.',
+ mk:'2 shots: the tile-to-stone morph and the light-up.',p:'Hundreds of glowing phone screens sliding together into an ancient dry-stone granite wall, chevron pattern along the top igniting with golden light that runs like current, cinematic, dusk',sh:[2,0,0]},
+{n:7,act:3,t:'The bird wakes',a:108,b:128,k:'ai',
+ pic:'In a niche of the wall sits a carved soapstone bird on a pillar. Light cracks through the stone along the chevrons. The bird lifts its head, shakes off stone dust, opens wings of light and flies straight out at the audience. Then the flight: Harare at dusk, the spray of Mosi-oa-Tunya, the balancing rocks of Matobo, and a rooftop where Rufaro looks up.',
+ w:[['Gogo','Once, they carried our birds far from home.'],['Rufaro','They found their way back.']],
+ snd:'Full score: both mbira parts, drums, voices. Wingbeats with heavy sub-bass as the bird passes over the room.',
+ why:'Most of the soapstone birds taken from Great Zimbabwe in the colonial era have since come home. What grows here can fly from here.',
+ mk:'5 shots, still first, then animated. The most expensive scene in the film.',p:'A carved soapstone bird on a stone pillar cracks open with golden light and takes flight straight toward the camera, wings made of light, stone dust and particles, epic low angle, 24fps',sh:[5,0,0]},
+{n:8,act:3,t:'Send',a:128,b:134,k:'ugc',
+ pic:'Close on Rufaro’s phone. She answers her cousin’s voice note, types, hits send. Cut to black and hold for two seconds of total silence.',
+ w:[['Typed on screen','Not coming. We’re building it here.']],
+ snd:'Keyboard taps, the send swoosh, then nothing. Every sound in the room drops out.',
+ why:'The answer to scene 4. The silence makes the whole room lean in before the reveal.',
+ mk:'1 UGC clip of thumb and screen. The message is laid on as a clean graphic so the words are exact.',p:'Close-up vertical phone footage of a young woman’s thumb typing a reply in a chat app at dusk, Harare rooftop behind, shallow focus',sh:[0,1,0]},
+{n:9,act:4,t:'The reveal',a:134,b:156,k:'gfx',
+ pic:'The same mbira note as scene 1. The pinpoint of light returns: it is the bird, landing at the centre and folding into the mark. The name builds like dry stone, block by block, each landing with a low knock and the last with a bass hit. The chevron draws itself underneath.',
+ w:[['On screen','Zimbabwe AI Institute'],['On screen','Stone by stone. Mind by mind.'],['Gogo, softly','Now you know.','closes the proverb from scene 3']],
+ snd:'The scene 1 note, a stone knock per block, then the full ensemble hits on the last letter.',
+ why:'The name is built the way the walls were: piece by piece, without mortar. Gogo finishes her proverb: now you have been told.',
+ mk:'1 AI shot of the bird landing. The name is animated in code, because AI video can’t spell reliably.',p:'A bird made of golden light gliding down out of darkness and landing at frame centre, wings folding, particles settling, black background, cinematic',sh:[1,0,0]},
+{n:10,act:4,t:'Without mortar',a:156,b:175,k:'gfx',
+ pic:'Black. Lines appear one at a time, huge, each held for four seconds. Then the launch date and web address. Stinger: Gogo’s phone clip again, squinting at the screen.',
+ w:[['On screen','Great Zimbabwe was built without mortar.'],['On screen','This film was built without a camera.'],['On screen','No cameras. No actors. No studio. 100% made with AI.'],['Gogo, stinger','Is it finished? Ehe. It’s finished.','laugh, then applause']],
+ snd:'Silence under the first two lines, one low note under “100%”. Gogo gets the laugh.',
+ why:'The AI credit lands as a point of pride, not a footnote: the same ingenuity, new tools. The film itself proves what the Institute teaches.',
+ mk:'Type animated in code. Gogo’s clip comes from the scene 5 session.',p:'',sh:[0,0,0]}
+];
+
+const E=[[0,.03],[9,.1],[10,.12],[20,.2],[30,.36],[32,.33],[40,.24],[49.5,.22],[50.5,.58],[58,.5],[68,.46],[72,.44],[82,.58],[90,.68],[100,.76],[108,.84],[118,.94],[126,1],[129,.42],[131.5,.3],[132,0],[134,0],[135,.1],[146,.4],[154,.92],[156,.72],[163,.42],[170,.34],[172,.55],[175,.22]];
+
+const CAST=[
+['Gogo','2, 3, 5, 6, 7, 9, 10','About 70, headwrap, reading glasses on a cord, quick to laugh','Older Shona woman, low and unhurried; English subtitles'],
+['Rufaro at 10','3','The same face as below, younger: plaits, school jersey','No lines'],
+['Rufaro at 19','4, 6, 7, 8','University student, braids, hoodie, cracked phone','Harare English with Shona'],
+['Cousin','4','Voice only','Upbeat, a little homesick, heard as a phone voice note'],
+['Farmer','5','Masvingo, wide hat, standing in maize','Shona and English'],
+['Student','5','Bulawayo, headphones round the neck, internet café','Ndebele and English'],
+['Nurse','5','Rural clinic, night shift, tired but sharp','English'],
+['Tailor','5','Mbare, tape measure round the neck, machine behind','Shona'],
+['Boy','5','About eight, school uniform, gap-toothed grin','English']
+];
+
+const MEAN=[
+['wall','The dry-stone wall','Great Zimbabwe has stood for centuries without mortar because every stone was placed by someone who knew where it went. AI is the next course on that wall, not a foreign object.','2, 6, 9'],
+['mbira','The mbira’s two parts','Mbira music is two interlocking lines, the lead (kushaura) and the reply (kutsinhira). Neither is the song alone. That is the partnership between people and AI that the Institute teaches.','3, 6, 9'],
+['phone','The cracked phone','The future already sits in every pocket. The questions people ask into their phones are the curriculum.','4, 5, 8'],
+['bird','The soapstone bird','Carried away and brought home. What grows here can fly from here, and the people who build it can stay.','7, 9'],
+['fire','The fireside proverb','Kuziva mbuya huudzwa: nobody knows until someone teaches them. Gogo starts it at the fire and finishes it at the reveal with “Now you know.”','3, 9']
+];
+
+const ROOM=[
+['Screen shape','Ask the venue for the exact ratio and resolution. The master is 3840 × 2160 (16:9) unless it’s an LED wall with its own shape.'],
+['Readable from the back row','Main lines at least a tenth of the screen height, each held four seconds or more. Set subtitles higher than TV position so the heads in front don’t cover them.'],
+['No strobing','Never more than three flashes a second. The light cracking through the stone and the bird’s take-off are the shots to check.'],
+['Lift the dark scenes','Projectors in a half-lit hall crush shadows. Grade the fire and power-cut scenes a little brighter than feels right on a laptop.'],
+['Mix for the room','Sub-bass on the bird and the reveal, true silence in scene 8. Ask the crew to kill walk-in music on cue.'],
+['Backups','The file on two drives plus a 1080p fallback, and one full run at show volume at rehearsal.']
+];
+
+const DEC=[
+['Your logo, name styling and end card','The reveal uses a placeholder wordmark. The bird and chevron should hand over to your real mark, with the launch date and web address after it.','Send the logo files and I’ll build scene 9 around them.'],
+['The venue’s screen','Its ratio and resolution decide how the vertical phone clips are framed.','16:9 at 4K.'],
+['Languages','Gogo speaks Shona with English subtitles; the chorus mixes Shona, Ndebele and English. AI voices in Shona need a test before we commit.','Mixed, as written, checked by native speakers.'],
+['The bird','The Zimbabwe Bird is a national emblem. A stylised soapstone bird inspired by it avoids copying the official emblem.','Stylised, and the client confirms they’re comfortable with it.'],
+['The “leaving” thread in scenes 4 and 8','It is the emotional spine, and it touches the diaspora head-on. Many in the room will cheer; check the client wants that message.','Keep it. The softer version swaps the cousin’s voice note for a job advert from abroad.'],
+['The tagline','Options are “Stone by stone. Mind by mind.”, “Built here.” and “Now you know.”','Stone by stone. Mind by mind.'],
+['The “100%” line','It is only true if every image, voice and note is generated. A real voice-over or filmed logo means changing it to “Made with AI”.','Keep everything generated so the line stays true.'],
+['Cut-downs','The same footage makes a 60-second social cut and a 15-second teaser built on the bird.','Make both once the main film is locked.']
+];
+
+/* ---------- sketch helpers ---------- */
+function wall(x0,y0,w,h,c,seed,fill,stroke,sw){const r=rng(seed);let o='';for(let y=y0;y<y0+h-.5;y+=c){let x=x0-r()*c*1.5;while(x<x0+w){const bw=c*(1.3+r()*1.8);o+=`<rect x="${f(x)}" y="${f(y+r()*1.4-.7)}" width="${f(bw-1.6)}" height="${f(c-1.6)}" rx="1.5"/>`;x+=bw}}return `<g fill="${fill}" stroke="${stroke}" stroke-width="${sw||.9}">${o}</g>`}
+function zig(x0,y,w,a,st){const p=[];for(let x=x0,i=0;x<=x0+w+.1;x+=st,i++)p.push(f(x)+','+f(y+(i%2?a:-a)));return p.join(' ')}
+const bg=c=>`<rect width="320" height="180" fill="${c}"/>`;
+const pen=s=>`<g filter="url(#pen)">${s}</g>`;
+const arrow=(x1,y1,x2,y2)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${CAM}" stroke-width="1.6" marker-end="url(#arr)"/>`;
+const note=(x,y,t,d,a)=>`<text x="${x}" y="${y}" class="${d?'nd':'n'}"${a?` text-anchor="${a}"`:''}>${t}</text>`;
+function head(cx,cy,r,fill,stroke,sw){sw=sw||.8;return `<circle cx="${f(cx)}" cy="${f(cy)}" r="${f(r)}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/><path d="M${f(cx-r*1.9)} ${f(cy+r*3)}C${f(cx-r*1.9)} ${f(cy+r*1.2)} ${f(cx+r*1.9)} ${f(cy+r*1.2)} ${f(cx+r*1.9)} ${f(cy+r*3)}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`}
+
+const P={};
+P[1]=()=>bg(NIGHT)+`<circle cx="160" cy="90" r="72" fill="url(#glow)" opacity=".5"/>`+pen(`<g fill="none" stroke="#fff" stroke-opacity=".3" stroke-width=".8">${[22,38,56,76].map(r=>`<circle cx="160" cy="90" r="${r}"/>`).join('')}</g>`)+`<circle cx="160" cy="90" r="3.5" fill="#fff4cf"/>`+note(14,166,'one mbira note, let it ring 6 s',1);
+P[2]=()=>{let o=bg('#fff')+`<circle cx="232" cy="80" r="48" fill="url(#glow)"/><circle cx="232" cy="80" r="15" fill="${GOLD}"/>`;
+ o+=pen(`<g fill="none" stroke="${INK}" stroke-opacity=".35" stroke-width=".8"><path d="M0 52C60 46 110 58 170 52S270 46 320 52"/><path d="M0 62C70 58 140 66 200 60S290 58 320 62"/></g>`);
+ o+=pen(wall(0,96,320,84,13,11,'#fff',INK))+`<rect x="0" y="130" width="320" height="50" fill="url(#hatch)" opacity=".6"/>`;
+ o+=pen(`<rect x="-2" y="80" width="324" height="16" fill="#fff" stroke="${INK}" stroke-width=".9"/><polyline points="${zig(0,88,320,4,8)}" fill="none" stroke="${INK}" stroke-width="1"/>`);
+ o+=pen(wall(0,67,150,13,13,4,'#fff',INK));
+ o+=pen(`<g stroke="${INK}" stroke-width="1" fill="#fff"><rect x="154" y="56" width="32" height="12" rx="1.5" transform="rotate(-6 170 62)"/><path d="M150 54C150 40 176 34 186 44L214 14L230 22L192 60Z"/>${[156,162,168,174].map(x=>`<rect x="${x}" y="47" width="6" height="13" rx="3"/>`).join('')}</g>`);
+ return o+arrow(18,150,18,48)+note(26,44,'crane up')};
+P[3]=()=>{let o=bg('#fff')+`<rect width="320" height="180" fill="url(#hatch)" opacity=".75"/><circle cx="30" cy="190" r="150" fill="url(#glow)" opacity=".9"/>`;
+ o+=pen(`<g stroke="${INK}" stroke-width="1"><path d="M40 182C40 96 280 96 280 182Z" fill="#fff"/><path d="M40 182C40 96 280 96 280 182Z" fill="url(#hatch)" opacity=".5"/><rect x="92" y="64" width="136" height="96" rx="6" fill="#fff"/><line x1="100" y1="92" x2="220" y2="92"/>${[40,48,54,58,62,58,54,48,40].map((l,i)=>`<rect x="${104+i*13}" y="92" width="6" height="${l}" rx="2" fill="#e9e5de"/>`).join('')}</g>`);
+ o+=pen(`<g stroke="${INK}" stroke-width="1.1" fill="#fff"><path d="M-4 146C40 138 110 140 150 142C162 143 166 152 158 158C120 166 40 172-4 174Z"/><path d="M324 136C290 134 214 138 172 144C163 146 162 154 170 156C214 158 290 160 324 158Z"/></g><g stroke="${INK}" stroke-width=".9" fill="none"><path d="M118 148c3 3 3 8 0 11M110 147c3 3 3 9 0 12M146 145c6 0 9 4 8 9M176 146c-5 0-8 3-7 7"/></g>`);
+ return o+note(12,24,'old thumb, young thumb, same key')};
+P[4]=()=>{let o=bg(NIGHT);const ph=x=>`<rect x="${x}" y="18" width="72" height="128" rx="10" fill="#22201e" stroke="#fff" stroke-opacity=".8" stroke-width="1.2"/><line x1="${x+28}" y1="25" x2="${x+44}" y2="25" stroke="#fff" stroke-opacity=".6" stroke-width="1.6" stroke-linecap="round"/>`;
+ o+=pen(ph(26)+ph(124)+ph(222));
+ o+=pen(`<g fill="none" stroke="#fff" stroke-opacity=".85" stroke-width=".9"><path d="M32 96V62h10v34M44 96V52h12v44M58 96V70h8v26M68 96V58h12v38"/><line x1="30" y1="125" x2="94" y2="125"/><path d="M36 118V102q0-6 6-6h36q8 0 10 8v14Z"/><path d="M42 100h8v6h-8zM54 100h8v6h-8zM66 100h8v6h-8z"/><circle cx="46" cy="120" r="4.5" fill="#22201e"/><circle cx="78" cy="120" r="4.5" fill="#22201e"/></g>`);
+ o+=`<polygon points="160,140 128,56 192,56" fill="${GOLD}" opacity=".22"/><ellipse cx="160" cy="74" rx="15" ry="18" fill="#ffe3a0"/>`;
+ o+=pen(`<g stroke="#fff" stroke-width=".9" fill="none"><path d="M146 66c-4-14 6-22 14-22s18 8 14 22"/><path d="M147 68l-4 22M173 68l4 22"/><path d="M134 122l26-6 26 6v14l-26-6-26 6z"/></g>`)+`<circle cx="154" cy="74" r="1.4" fill="${INK}"/><circle cx="166" cy="74" r="1.4" fill="${INK}"/>`;
+ o+=pen(`<rect x="230" y="52" width="40" height="16" rx="7" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/>`)+`<rect x="230" y="78" width="56" height="22" rx="9" fill="#0b7a3e"/><path d="M237 84l6 5-6 5z" fill="#fff"/>`+[4,9,6,11,7,12,5,9,6,4].map((h,i)=>`<rect x="${f(248+i*3.4)}" y="${f(89-h/2)}" width="1.8" height="${h}" rx=".9" fill="#fff"/>`).join('');
+ return o+note(62,166,'kombi rank',1,'middle')+note(160,166,'power cut',1,'middle')+note(258,166,'voice note',1,'middle')};
+P[5]=()=>{let o=bg('#fff');const r=rng(5);let g='';for(let row=0;row<3;row++)for(let c=0;c<9;c++){const x=10+c*34,y=8+row*50;g+=`<rect x="${x}" y="${y}" width="28" height="44" rx="4" fill="${r()<.3?'url(#hatch)':'#fff'}" stroke="${INK}" stroke-width=".7"/>`+head(x+14,y+15,5,'none',INK,.7)}
+ o+=pen(g);let fr='',qs='';[22,96,170,244].forEach((x,i)=>{fr+=`<rect x="${x}" y="74" width="56" height="98" rx="7" fill="#fff" stroke="${INK}" stroke-width="1.1"/>`+head(x+28,104,10,'#fff',INK,1);if(i%2===0)qs+=`<circle cx="${x+50}" cy="80" r="10" fill="${GOLD}"/><text x="${x+50}" y="85" text-anchor="middle" class="wm" style="font-size:14px" fill="${INK}">?</text>`});
+ return o+pen(fr)+qs};
+P[6]=()=>{let o=bg('#fff');const r=rng(9);let g='';for(let y=62;y<180;y+=24){let x=-r()*14;while(x<320){const w=15+r()*8;g+=`<rect x="${f(x)}" y="${y}" width="${f(w)}" height="22" rx="3.5" fill="${r()<.25?'#efece6':'#fff'}" stroke="${INK}" stroke-width=".8"/><circle cx="${f(x+w/2)}" cy="${y+8}" r="2.6" fill="none" stroke="${INK}" stroke-width=".6"/><path d="M${f(x+w/2-5)} ${y+19}q5-7 10 0" fill="none" stroke="${INK}" stroke-width=".6"/>`;x+=w+2}}
+ o+=pen(g)+pen(`<rect x="-2" y="36" width="324" height="24" fill="#fff" stroke="${INK}" stroke-width=".9"/>`);
+ o+=`<polyline points="${zig(0,48,320,6,10)}" fill="none" stroke="${GOLD}" stroke-width="7" opacity=".55" filter="url(#bl)"/><polyline points="${zig(0,48,320,6,10)}" fill="none" stroke="${GOLD}" stroke-width="2.4"/><circle cx="210" cy="54" r="16" fill="url(#glow)"/><circle cx="210" cy="54" r="4" fill="#fff" stroke="${GOLD}" stroke-width="1.5"/>`;
+ return o+arrow(6,128,36,128)+arrow(314,152,284,152)+note(10,24,'phones lock into stone, the chevron lights up')};
+P[7]=()=>{let o=bg('#fff')+`<circle cx="160" cy="92" r="132" fill="url(#glow)"/>`;
+ for(let i=0;i<14;i++){const a=-Math.PI/2+(i-6.5)*.16,L=220;o+=`<polygon points="160,150 ${f(160+Math.cos(a-.025)*L)},${f(150+Math.sin(a-.025)*L)} ${f(160+Math.cos(a+.025)*L)},${f(150+Math.sin(a+.025)*L)}" fill="${GOLD}" opacity=".2"/>`}
+ o+=pen(wall(0,142,320,38,12,5,'#fff',INK))+`<rect x="146" y="140" width="28" height="40" fill="#ffe7a6"/>`;
+ o+=pen(`<rect x="146" y="140" width="28" height="40" fill="none" stroke="${INK}" stroke-width="1"/><rect x="153" y="156" width="14" height="24" fill="#fff" stroke="${INK}" stroke-width=".9"/>`);
+ o+=`<g stroke="${GOLD}" stroke-width="1.6" fill="none"><polyline points="146,150 130,146 118,156 100,150 84,160"/><polyline points="174,152 192,146 206,158 224,150 240,162"/><polyline points="146,168 126,172 110,166"/><polyline points="174,170 196,176 214,168"/></g>`;
+ const r=rng(3);for(let i=0;i<46;i++){const a=r()*Math.PI*2,d=20+r()*110;o+=`<circle cx="${f(160+Math.cos(a)*d*1.3)}" cy="${f(92+Math.sin(a)*d*.55)}" r="${f(.6+r()*1.6)}" fill="${GOLD}" opacity="${f(.4+r()*.6)}"/>`}
+ o+=`<use href="#bfly" transform="translate(160 100) scale(1.1)" fill="#fffaf0" stroke="${INK}" stroke-width=".9" filter="url(#pen)"/>`;
+ o+=pen(`<g stroke="${INK}" stroke-width="1" stroke-linecap="round">${[[64,58,44,50],[256,58,276,50],[60,112,38,118],[260,112,282,118]].map(([a,b,c,d])=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}"/>`).join('')}</g>`);
+ return o+note(10,22,'flies out over the audience')};
+P[8]=()=>{let o=bg('#fff')+`<rect x="204" y="0" width="116" height="180" fill="${NIGHT}"/>`;
+ o+=pen(`<rect x="62" y="10" width="84" height="166" rx="12" fill="#fff" stroke="${INK}" stroke-width="1.1"/>`)+`<rect x="70" y="30" width="44" height="14" rx="6" fill="#0b7a3e"/>`;
+ o+=pen(`<rect x="12" y="66" width="184" height="48" rx="10" fill="#fff7e0" stroke="${INK}" stroke-width="1.1"/>`)+`<text x="24" y="86" class="ui" fill="${INK}">Not coming.</text><text x="24" y="104" class="ui" fill="${INK}">We’re building it here.</text>`;
+ o+=`<circle cx="176" cy="132" r="10" fill="${GOLD}"/><path d="M172 127l9 5-9 5z" fill="#fff"/>`;
+ o+=pen(`<path d="M138 180C132 162 140 146 156 140C164 138 170 144 166 152C160 162 158 170 160 180Z" fill="#fff" stroke="${INK}" stroke-width="1.1"/>`);
+ return o+note(262,84,'cut to black',1,'middle')+note(262,104,'2 s of silence',1,'middle')};
+P[9]=()=>bg(NIGHT)+`<ellipse cx="160" cy="92" rx="150" ry="90" fill="url(#glow)" opacity=".42"/><use href="#bfly" transform="translate(160 38) scale(.34)" fill="${GOLD}"/><text x="160" y="102" text-anchor="middle" class="wm" style="font-size:40px" fill="url(#stonepat)">ZIMBABWE</text><text x="160" y="127" text-anchor="middle" class="wm" style="font-size:19px;letter-spacing:3px" fill="#e8e3da">AI INSTITUTE</text><polyline points="${zig(96,142,128,3,6)}" fill="none" stroke="${GOLD}" stroke-width="1.6"/><text x="160" y="166" text-anchor="middle" class="ui" fill="#cfc9bf">Stone by stone. Mind by mind.</text>`;
+P[10]=()=>bg(NIGHT)+`<text x="22" y="40" class="ui" fill="#fff">Great Zimbabwe was built without mortar.</text><text x="22" y="62" class="ui" fill="#fff">This film was built without a camera.</text><text x="22" y="108" class="wm" style="font-size:26px;font-stretch:100%" fill="${GOLD}">100% made with AI</text><text x="22" y="132" class="ui" fill="#cfc9bf">No cameras. No actors. No studio.</text>`+note(22,164,'each line holds 4 seconds',1);
+
+/* ---------- hero auditorium ---------- */
+function hero(){const r=rng(42);let sc=`<rect x="230" y="30" width="1140" height="641" fill="url(#sky)"/>`;
+ for(let i=0;i<40;i++)sc+=`<circle cx="${f(240+r()*1120)}" cy="${f(40+r()*200)}" r="${f(.8+r()*1.4)}" fill="#fff" opacity="${f(.2+r()*.5)}"/>`;
+ sc+=`<path d="M230 470C360 440 460 455 560 462S900 452 1040 460S1280 446 1370 456V560H230Z" fill="#2a1a20"/><g fill="#22151a"><ellipse cx="330" cy="454" rx="54" ry="30"/><ellipse cx="346" cy="416" rx="34" ry="20"/><ellipse cx="338" cy="389" rx="18" ry="12"/><ellipse cx="1290" cy="448" rx="46" ry="26"/><ellipse cx="1278" cy="416" rx="26" ry="15"/></g>`;
+ sc+=`<circle id="hgl" cx="800" cy="340" r="520" fill="url(#hglow)"/>`;
+ for(let i=0;i<16;i++){const a=-Math.PI/2+(i-7.5)*.11,L=760;sc+=`<polygon points="800,600 ${f(800+Math.cos(a-.018)*L)},${f(600+Math.sin(a-.018)*L)} ${f(800+Math.cos(a+.018)*L)},${f(600+Math.sin(a+.018)*L)}" fill="#ffd56b" opacity=".07"/>`}
+ let st='';for(let y=470;y<672;y+=22){let x=230-r()*40;while(x<1370){const bw=34+r()*52,cx=x+bw/2,t=Math.max(0,1-Math.hypot((cx-800)/600,(y-560)/240))**1.5;st+=`<rect x="${f(x)}" y="${f(y+r()*2-1)}" width="${f(bw-3)}" height="19" rx="3" fill="${mix('#221d1a','#9a7040',t)}"/>`;x+=bw}}
+ sc+=`<path d="M230 520Q800 470 1370 520V672H230Z" fill="#0e0c0b"/><g clip-path="url(#wallc)">${st}</g>`;
+ const yc=x=>{const t=(x-230)/1140;return 520-100*t*(1-t)};
+ let top=[],bot=[];for(let x=230;x<=1370;x+=20){top.push(f(x)+' '+f(yc(x)+12));bot.unshift(f(x)+' '+f(yc(x)+46))}
+ sc+=`<path d="M${top.join('L')}L${bot.join('L')}Z" fill="#14100d"/>`;
+ const ch=off=>{const p=[];for(let x=230,i=0;x<=1372;x+=18,i++)p.push(f(x)+','+f(yc(x)+off+(i%2?7:-7)));return p.join(' ')};
+ sc+=`<g fill="none" stroke="#f2a900"><polyline points="${ch(22)}" stroke-width="9" opacity=".5" filter="url(#hb)"/><polyline points="${ch(36)}" stroke-width="9" opacity=".5" filter="url(#hb)"/><polyline points="${ch(22)}" stroke-width="3"/><polyline points="${ch(36)}" stroke-width="3"/></g>`;
+ sc+=`<rect x="772" y="548" width="56" height="110" rx="4" fill="url(#niche)"/>`;
+ let cr='';for(let k=0;k<8;k++){const side=k%2?1:-1;let x=side>0?828:772,y=560+r()*90;const p=[f(x)+','+f(y)];for(let j=0;j<6;j++){x+=side*(18+r()*22);y+=(r()-.5)*30;p.push(f(x)+','+f(y))}cr+=`<polyline points="${p.join(' ')}"/>`}
+ sc+=`<g fill="none" stroke="#ffcf5a" stroke-linejoin="round"><g stroke-width="8" opacity=".45" filter="url(#hb)">${cr}</g><g stroke-width="2.5">${cr}</g></g>`;
+ for(let i=0;i<190;i++){const a=r()*Math.PI*2,d=Math.pow(r(),.7)*460;sc+=`<circle cx="${f(800+Math.cos(a)*d*1.25)}" cy="${f(330+Math.sin(a)*d*.62)}" r="${f(.7+r()*2.5)}" fill="#ffe2a0" opacity="${f(.25+r()*.65)}"/>`}
+ sc+=`<use href="#bfly" transform="translate(800 300) scale(3.7)" fill="#f2a900" opacity=".85" filter="url(#hb)"/><use href="#bfly" transform="translate(800 300) scale(3.7)" fill="url(#bgrad)" stroke="#fff6dc" stroke-width=".5"/>`;
+ let o=`<rect width="1600" height="800" fill="#0c0b0a"/><g clip-path="url(#scr)">${sc}</g><rect x="230" y="30" width="1140" height="641" fill="none" stroke="#2c2824" stroke-width="3"/><ellipse cx="800" cy="820" rx="1000" ry="230" fill="url(#spill)"/>`;
+ const sh=(x,y,q)=>`M${f(x-q*2.1)} ${f(y+q*3.2)}C${f(x-q*2.1)} ${f(y+q*1.05)} ${f(x+q*2.1)} ${f(y+q*1.05)} ${f(x+q*2.1)} ${f(y+q*3.2)}Z`;
+ for(let i=0;i<5;i++){const y=664+i*36,q=12+i*5,sp=q*2.55;for(let x=-r()*sp;x<1640;x+=sp){const hx=x+(r()-.5)*q*.5,hy=y+(r()-.5)*4,op=f(.12+.5*Math.max(0,1-Math.abs(hx-800)/900));o+=`<circle cx="${f(hx)}" cy="${f(hy-2.5)}" r="${q}" fill="#f6bd4f" opacity="${op}"/><path d="${sh(hx,hy-2.5,q)}" fill="#f6bd4f" opacity="${op}"/><circle cx="${f(hx)}" cy="${f(hy)}" r="${q}" fill="#070605"/><path d="${sh(hx,hy,q)}" fill="#070605"/>`}}
+ document.getElementById('aud').innerHTML=o}
+
+/* ---------- energy timeline ---------- */
+const box=document.getElementById('arcbox'),arc=document.getElementById('arc');
+function draw(){const W=box.clientWidth,H=box.clientHeight;if(!W||!H)return;const nar=W<520,L=nar?8:40,R=nar?8:16,T=40,B=72,pw=W-L-R,ph=H-T-B;
+ const X=t=>L+t/175*pw,Y=v=>T+(1-v)*ph;let o='';
+ ACTS.forEach(([nm,a,b,sn])=>{const room=X(b)-X(a);const lab=room>sn.length*8+14?sn:sn.split(' ')[0];o+=`<line x1="${f(X(a))}" x2="${f(X(a))}" y1="${T-30}" y2="${f(T+ph)}" style="stroke:var(--rule)"/><text x="${f(X(a)+6)}" y="${T-14}" class="tk">${lab}</text>`});
+ const pts=E.map(([t,v])=>f(X(t))+','+f(Y(v)));
+ o+=`<path d="M${f(X(0))},${f(Y(0))}L${pts.join('L')}L${f(X(175))},${f(Y(0))}Z" style="fill:#f2a900;fill-opacity:.3"/><polyline points="${pts.join(' ')}" fill="none" style="stroke:var(--ink)" stroke-width="2.5" stroke-linejoin="round"/><line x1="${L}" x2="${f(L+pw)}" y1="${f(Y(0))}" y2="${f(Y(0))}" style="stroke:var(--ink)"/>`;
+ const sy=T+ph+8;
+ S.forEach(s=>{const x1=X(s.a)+1,w=X(s.b)-X(s.a)-2;if(s.k==='hyb')o+=`<rect x="${f(x1)}" y="${sy}" width="${f(w/2)}" height="14" style="fill:#f2a900"/><rect x="${f(x1+w/2)}" y="${sy}" width="${f(w/2)}" height="14" style="fill:var(--green)"/>`;else o+=`<rect x="${f(x1)}" y="${sy}" width="${f(w)}" height="14" rx="2" style="fill:${s.k==='ai'?'#f2a900':s.k==='ugc'?'var(--green)':'var(--mute)'}"/>`;o+=`<text x="${f(X((s.a+s.b)/2))}" y="${sy+32}" text-anchor="middle" class="tn">${s.n}</text>`});
+ (nar?[0,60,120,175]:[0,30,60,90,120,150,175]).forEach(t=>{o+=`<text x="${f(X(t))}" y="${H-6}" text-anchor="${t===0?'start':t===175?'end':'middle'}" class="tk">${mm(t)}</text>`});
+ const ax=X(50.5),ay=Y(.58);o+=`<line x1="${f(ax)}" y1="${f(ay-4)}" x2="${f(ax)}" y2="${f(Y(.8))}" style="stroke:var(--ink)"/><text x="${f(ax+6)}" y="${f(Y(.8)+4)}">${nar?'Hard cut':'Hard cut to phone footage'}</text>`;
+ const sx=X(133);o+=`<text x="${f(sx)}" y="${f(Y(0)-8)}" text-anchor="middle" class="tn">${nar?'':'silence'}</text>`;
+ arc.innerHTML=o}
+const ro=new ResizeObserver(draw);ro.observe(box);
+
+/* ---------- render sections ---------- */
+const GL={wall:`<g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="30" width="16" height="10"/><rect x="22" y="30" width="22" height="10"/><rect x="4" y="18" width="24" height="10"/><rect x="30" y="18" width="14" height="10"/><polyline points="${zig(4,10,40,3,5)}" stroke="#f2a900" stroke-width="2"/></g>`,
+ mbira:`<g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="5" width="32" height="36" rx="3"/><line x1="11" y1="14" x2="37" y2="14"/>${[20,24,27,29,27,24,20].map((l,i)=>`<line x1="${f(13+i*3.7)}" y1="14" x2="${f(13+i*3.7)}" y2="${14+l}" stroke="#f2a900" stroke-width="1.8"/>`).join('')}</g>`,
+ phone:`<g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="13" y="3" width="22" height="42" rx="4"/><circle cx="24" cy="18" r="5"/><path d="M16 34c2-7 14-7 16 0"/><path d="M28 7l-6 9 5 2-4 8" stroke="#f2a900"/></g>`,
+ bird:`<use href="#bfly" transform="translate(24 27) scale(.3)" fill="#f2a900" stroke="currentColor" stroke-width="4"/>`,
+ fire:`<path d="M24 5C31 15 37 20 35 30C34 38 29 43 24 43C18 43 13 38 14 30C15 24 20 22 20 15C22 18 23 21 24 22C25 16 25 11 24 5Z" fill="#f2a900" stroke="currentColor" stroke-width="1.6"/>`};
+document.getElementById('means').innerHTML=MEAN.map(([g,nm,tx,sc])=>`<li><svg viewBox="0 0 48 48" aria-hidden="true">${GL[g]}</svg><b>${esc(nm)}</b><p>${esc(tx)}</p><span class="sc">Scenes ${esc(sc)}</span></li>`).join('');
+
+const scene=s=>`<article class="scene" id="scene-${s.n}"><div><div class="pan"><svg viewBox="0 0 320 180" role="img" aria-label="Sketch of scene ${s.n}, ${esc(s.t)}">${P[s.n]()}</svg></div>${s.w.length?`<div class="words">${s.w.map(([w,l,n])=>`<p>${w?`<span class="who">${esc(w)}</span>`:''}<span class="line">“${esc(l)}”</span>${n?` <span class="aside">${esc(n)}</span>`:''}</p>`).join('')}</div>`:'<p class="words aside">No words.</p>'}</div><div><h4>Scene ${s.n}: ${esc(s.t)}</h4><div class="meta"><span class="tc">${mm(s.a)}–${mm(s.b)}</span><span class="tag ${s.k}">${KN[s.k]}</span><span class="aside">${s.b-s.a} s</span></div><dl class="notes"><dt>Picture</dt><dd>${esc(s.pic)}</dd><dt>Sound</dt><dd>${esc(s.snd)}</dd><dt>Why it’s there</dt><dd>${esc(s.why)}</dd></dl><p class="make"><b>Make:</b> ${esc(s.mk)}${s.p?` Prompt seed: <q>${esc(s.p)}</q>`:''}</p></div></article>`;
+document.getElementById('scenes').innerHTML=ACTS.map((a,i)=>`<h3 class="act">${esc(a[0])}<span>${mm(a[1])}–${mm(a[2])}</span></h3>`+S.filter(s=>s.act===i).map(scene).join('')).join('');
+
+document.getElementById('castRows').innerHTML=CAST.map(c=>`<tr>${c.map((v,i)=>`<td data-l="${['Who','Scenes','Look','Voice'][i]}">${esc(v)}</td>`).join('')}</tr>`).join('');
+
+const tot=S.reduce((a,s)=>a.map((v,i)=>v+s.sh[i]),[0,0,0]);
+const STEPS=[
+['Lock the script and the look','This board, your changes, and the Shona and Ndebele lines checked.'],
+['Cast sheets',`${CAST.length} looks, each a character sheet so faces hold across shots. Higgsfield character sheets.`],
+['Keyframes',`One still per shot (${tot[0]+tot[1]}) plus ${tot[2]} portraits for the mosaic. Higgsfield image generation.`],
+['Animate the cinematic shots',`${tot[0]} clips of 5 to 10 seconds from the keyframes. Higgsfield image to video.`],
+['Phone footage',`${tot[1]} UGC clips, the talking ones lip-synced to their lines. Higgsfield UGC and talking video.`],
+['Voices, score and sound','Gogo, Rufaro and the chorus voiced in Fish Audio after a Shona test; an mbira-led score and stone, fire and street sound in Higgsfield audio.'],
+['Type and the reveal','The light point, typed message, stone-built name and end card animated in code by me and rendered at 4K.'],
+['Edit, upscale, room test','Cut to the timeline above, upscale to 4K, then play it in the venue at show volume.']];
+document.getElementById('route').innerHTML=STEPS.map(([b,t],i)=>`<li><span class="dot">${i+1}</span><b>${esc(b)}</b><span>${esc(t)}</span></li>`).join('');
+document.getElementById('figs').innerHTML=[[tot[0],'AI cinematic clips'],[tot[1],'phone UGC clips'],[tot[2],'mosaic portraits'],[CAST.length,'cast looks to lock']].map(([n,l])=>`<div><span class="big">${n}</span><span>${l}</span></div>`).join('');
+document.getElementById('roomList').innerHTML=ROOM.map(([b,t])=>`<li><b>${esc(b)}</b>${esc(t)}</li>`).join('');
+document.getElementById('decList').innerHTML=DEC.map(([q,w,d])=>`<li><b>${esc(q)}</b>${esc(w)}<span class="def"><i>Default:</i> ${esc(d)}</span></li>`).join('');
+
+/* ---------- copy ---------- */
+function scriptText(){let t='STONE BY STONE\nLaunch film for the Zimbabwe AI Institute. Draft script v1, runtime 2:55.\n\n';ACTS.forEach((a,i)=>{t+=a[0].toUpperCase()+'\n\n';S.filter(s=>s.act===i).forEach(s=>{t+=`SCENE ${s.n}: ${s.t.toUpperCase()} (${mm(s.a)}–${mm(s.b)}, ${KN[s.k]})\nPICTURE: ${s.pic}\n`;s.w.forEach(([w,l,n])=>{t+=`${w?w.toUpperCase()+': ':''}${l}${n?' ('+n+')':''}\n`});t+=`SOUND: ${s.snd}\n\n`})});return t.trim()}
+const promptText=()=>S.filter(s=>s.p).map(s=>`Scene ${s.n}, ${s.t}: ${s.p}`).join('\n\n');
+function copy(txt,msg,ta){const fall=()=>{ta.hidden=false;ta.value=txt;ta.focus();ta.select();msg.textContent='Select all in the box below and copy'};try{navigator.clipboard.writeText(txt).then(()=>{msg.textContent='Copied';ta.hidden=true},fall)}catch(e){fall()}}
+document.getElementById('cpScript').addEventListener('click',()=>copy(scriptText(),document.getElementById('msgScript'),document.getElementById('taScript')));
+document.getElementById('cpPrompts').addEventListener('click',()=>copy(promptText(),document.getElementById('msgPrompts'),document.getElementById('taPrompts')));
+
+hero();draw();
+}
+</script>
+</body>
+</html>
