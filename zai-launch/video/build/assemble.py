@@ -21,10 +21,10 @@ i_f = inp(f'{D}/y24.mp4')
 i_m = inp(f'{D}/y25.mp4')
 i_w = inp(f'{D}/v26.mp4')
 i_g = inp(f'{D}/y27.mp4')
-i_r = inp(os.environ.get('V28', f'{D}/v28.mp4'))
 Y29P = os.environ.get('Y29', f'{D}/y29.mp4')
 i_e = inp(Y29P)
-i_k10 = inp(f'{D}/k10.png', '-loop', '1', '-t', '4')
+i_k10 = inp(f'{D}/k10.png', '-loop', '1', '-t', '4.24')
+i_logo = inp(f'{D}/s7_logo.mp4')  # INTRODUCING + logo, drawn by logo_end.py
 
 f = []
 def seg(i, a, b, label, extra=''):
@@ -65,14 +65,17 @@ for k, (i, parts, start) in enumerate(tiles):
     prev = f'm{k}'
 f.append(f'[{prev}]setsar=1[S2]')
 
-# S3 wave (13-17), S4 veranda (17-22), S5 reveal (22-26), S6 card (26-30)
+# S3 wave (13-17), S4 veranda (17-22), S6 '100% made with AI' card (22-26), S7 INTRODUCING + logo (26-30)
 seg(i_w, 0, 4, 'S3', f',scale={W}:{H},setsar=1')
 seg(i_g, 0, 5, 'S4', f',scale={W}:{H},setsar=1')
-seg(i_r, 0, 4, 'S5', f',scale={W}:{H},setsar=1')
-seg(i_e, 0, 4, 's6v', f',scale={W}:{H}')
+seg(i_e, 0, 4.24, 's6v', f',scale={W}:{H}')
 f.append(f'[{i_k10}:v]crop=990:294:18:376,scale=1000:-2,format=rgba,fade=t=in:st=0.3:d=0.4:alpha=1,setpts=PTS-STARTPTS[k10]')
-f.append('[s6v][k10]overlay=70:(H-h)/2-60:shortest=1,setsar=1[S6]')
-f.append('[S1][S2][S3][S4][S5][S6]concat=n=6:v=1:a=0,format=yuv420p[vout]')
+f.append('[s6v][k10]overlay=70:(H-h)/2-60:shortest=1,setsar=1,format=yuv420p,settb=AVTB[S6]')
+seg(i_logo, 0, 4, 'S7', ',setsar=1,format=yuv420p,settb=AVTB')
+f.append('[S1][S2][S3][S4]concat=n=4:v=1:a=0,format=yuv420p[pa]')
+# 0.24 s dip to white from Gogo's card into the logo ending (card is 4.24 s, so the cut still lands at 26.0)
+f.append('[S6][S7]xfade=transition=fadewhite:duration=0.24:offset=4.0[pb]')
+f.append('[pa][pb]concat=n=2:v=1:a=0,format=yuv420p[vout]')
 
 # --- audio ---
 aud = []  # (path, start_sec, gain_db)
@@ -85,17 +88,17 @@ A(f'{D}/y24.mp4', 8.85 - 0.85, 0)            # farmer
 A(f'{D}/y25.mp4', 11.25 - 2.2, 0)            # tailor
 A(f'{D}/y27.mp4', 17.0, 0)                   # Gogo teaches (synced)
 A(f'{V}/L08.wav', 21.8, -2)                 # Tinashe: Gogo...
-A(f'{V}/L09.wav', 24.0, 0)                   # Tinashe VO tagline
-A(Y29P, 26.0, 0)                   # Gogo: Me? AI? ... (synced)
+A(Y29P, 22.0, 0)                             # Gogo: Me? AI? ... (synced)
+A(f'{V}/L09.wav', 27.45, 0)                   # Tinashe VO: Zimbabwe AI Institute. Everyone's invited.
 for name, at, g in [('whoosh', 3.95, -8), ('whoosh', 6.05, -10), ('whoosh', 8.8, -10), ('whoosh', 11.2, -10),
-                    ('thunder', 10.45, -4), ('cheer', 12.9, -6), ('stones', 22.2, -2), ('bass', 22.7, -3),
-                    ('tap', 2.9, -6)]:
+                    ('thunder', 10.45, -4), ('cheer', 12.9, -6), ('whoosh', 25.9, -12), ('bass', 25.8, -4),
+                    ('tap', 2.9, -6), ('shimmer', 28.3, -14)]:
     p = f'{S}/{name}.mp3'
     if os.path.exists(p): A(p, at, g)
 
 # Speech segments are cut to the windows actually used on screen.
 cuts = {f'{D}/y22.mp4': (0.35, 2.45), f'{D}/y24.mp4': (0.85, 3.35), f'{D}/y25.mp4': (2.2, 4.24),
-        f'{D}/y21.mp4': (0, 4.0), f'{V}/L08.wav': (0, 1.2), f'{D}/y27.mp4': (0, 5.0), Y29P: (0, 4.0)}
+        f'{D}/y21.mp4': (0, 4.0), f'{V}/L08.wav': (0, 1.2), f'{D}/y27.mp4': (0, 5.0), Y29P: (0, 4.24)}
 alabels = []
 for n, (p, at, g) in enumerate(aud):
     i = inp(p)
@@ -115,17 +118,17 @@ if os.path.exists(music):
     i = inp(music)
     # The generated bed drops at 8.5 s, not 13 s, so it is cut into sections:
     # (src_a, src_b, place_at, gain_db). Short fades hide the joins at scene cuts.
-    MSEG = [(0.0, 8.5, 4.5, -2),     # mbira intro under the montage, drop lands at 13 s
-            (8.5, 12.5, 13.0, 0),    # the drop: the wave
-            (0.5, 5.5, 17.0, -6),    # back to soft mbira on the veranda
-            (12.5, 16.5, 22.0, 0),   # groove under the reveal
-            (25.5, 29.5, 26.0, 0)]   # the track's own tail and button ending
+    # (src_a, src_b, place_at, gain_db, fade_out_s)
+    MSEG = [(0.0, 8.5, 4.5, -2, 0.12),     # mbira intro under the montage, drop lands at 13 s
+            (8.5, 12.5, 13.0, 0, 0.12),    # the drop: the wave
+            (0.5, 8.3, 17.0, -6, 0.8),     # soft mbira under the veranda and Gogo's card, out by 24.8 s
+            (7.1, 11.1, 26.0, 0, 0.12)]    # mbira under INTRODUCING, drop lands with the logo at 27.4 s
     f.append(f'[{i}:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit={len(MSEG)}' +
              ''.join(f'[mi{k}]' for k in range(len(MSEG))))
     mlabs = []
-    for k, (a, b, at, g) in enumerate(MSEG):
+    for k, (a, b, at, g, fo) in enumerate(MSEG):
         d = b - a
-        f.append(f'[mi{k}]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.06,afade=t=out:st={d-0.12}:d=0.12,'
+        f.append(f'[mi{k}]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.06,afade=t=out:st={d-fo}:d={fo},'
                  f'volume={g}dB,adelay={int(at*1000)}:all=1[ms{k}]')
         mlabs.append(f'[ms{k}]')
     f.append(''.join(mlabs) + f'amix=inputs={len(MSEG)}:normalize=0:dropout_transition=0,volume=-6dB[mus]')
@@ -135,7 +138,7 @@ if os.path.exists(music):
     f.append('[dlg1][musd]amix=inputs=2:normalize=0[mix]')
 else:
     f.append('[dlg]anull[mix]')
-f.append('[mix]atrim=0:30,afade=t=out:st=29.4:d=0.6,loudnorm=I=-16:TP=-1.5:LRA=11[aout]')
+f.append('[mix]atrim=0:30,afade=t=out:st=29.55:d=0.45,loudnorm=I=-16:TP=-1.5:LRA=11[aout]')
 
 cmd = ['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y']
 for opts, p in inputs:
